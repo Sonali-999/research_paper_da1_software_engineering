@@ -27,8 +27,6 @@ vulnerability to category-specific feature manifolds, which
 hinders their applicability to new domains.
 From a deployment perspective, PatchCore is best suitable
 for controlled industrial settings with stable product categories,
-Fig. 6. Distribution of anomaly scores for normal and defective samples across PaDiM, SPADE, and PatchCore, illustrating varying degrees of class separability
-and detection effectiveness.
 whereas SPADE provides relatively better robustness for ap-
 plications that involve the frequent addition of new object
 categories. However, none of the evaluated methods fully
